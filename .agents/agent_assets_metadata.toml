@@ -1,5 +1,4 @@
 uploads = []
-outputs = []
 
 [[generated]]
 id = "n9TDQTg4EpWXlkLazb1w0"
@@ -60,3 +59,9 @@ id = "-sF4u9i-u1LYf4JFMwDj0"
 uri = "file://artifacts/gravitywrite-clone/public/images/why-5.png"
 type = "image"
 title = "dark ui dashboard screenshot 5"
+
+[[outputs]]
+id = "nIRwKJyM3Iwyp8rw8LtFt"
+uri = "file://marketingstuffs-complete.zip"
+type = "unspecified"
+title = "Marketingstuffs — Complete Project Package"
