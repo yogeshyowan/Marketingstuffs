@@ -1,0 +1,28 @@
+
+Last login: Sat May  9 05:34:33 2026 from 106.51.179.208
+root@ubuntu-4gb-hel1-3:~# sudo lsof -i :80
+sudo lsof -i :443
+docker ps
+COMMAND       PID USER   FD   TYPE   DEVICE SIZE/OFF NODE NAME
+docker-pr 3471291 root    8u  IPv4 30072387      0t0  TCP *:http (LISTEN)
+docker-pr 3471296 root    8u  IPv6 30072388      0t0  TCP *:http (LISTEN)
+COMMAND       PID USER   FD   TYPE   DEVICE SIZE/OFF NODE NAME
+docker-pr 3471312 root    8u  IPv4 30073223      0t0  TCP *:https (LISTEN)
+docker-pr 3471319 root    8u  IPv6 30073224      0t0  TCP *:https (LISTEN)
+docker-pr 3471333 root    8u  IPv4 30072446      0t0  UDP *:https
+docker-pr 3471338 root    8u  IPv6 30072447      0t0  UDP *:https
+CONTAINER ID   IMAGE                COMMAND                  CREATED       STATUS                 PORTS                                                                                                                             NAMES
+cf3360d79d47   auditee-web          "/docker-entrypoint.…"   3 hours ago   Up 3 hours (healthy)   0.0.0.0:8090->80/tcp, [::]:8090->80/tcp                                                                                           auditee-web-1
+d98f584d6d44   auditee-api          "/usr/bin/tini -- /e…"   3 hours ago   Up 3 hours (healthy)   8080/tcp                                                                                                                          auditee-api-1
+6dcd5a058ee5   postgres:16-alpine   "docker-entrypoint.s…"   3 hours ago   Up 3 hours (healthy)   5432/tcp                                                                                                                          auditee-db-1
+797a088c9a69   platform-api         "docker-entrypoint.s…"   3 weeks ago   Up 3 weeks             8080/tcp                                                                                                                          platform-api-1
+40a7892d0a86   platform-frontend    "/docker-entrypoint.…"   3 weeks ago   Up 3 weeks             80/tcp                                                                                                                            platform-frontend-1
+61dcbb392c93   userapp-11:latest    "docker-entrypoint.s…"   3 weeks ago   Up 3 weeks             0.0.0.0:4138->3000/tcp, [::]:4138->3000/tcp                                                                                       userapp-11
+41b05cc65b9f   userapp-10:latest    "docker-entrypoint.s…"   3 weeks ago   Up 3 weeks             0.0.0.0:8881->3000/tcp, [::]:8881->3000/tcp                                                                                       userapp-10
+62c11367ec9d   userapp-9:latest     "docker-entrypoint.s…"   3 weeks ago   Up 3 weeks             0.0.0.0:8101->3000/tcp, [::]:8101->3000/tcp                                                                                       userapp-9
+bef7931b668f   userapp-8:latest     "docker-entrypoint.s…"   3 weeks ago   Up 3 weeks             0.0.0.0:5615->3000/tcp, [::]:5615->3000/tcp                                                                                       userapp-8
+ebbcee0d4015   userapp-7:latest     "docker-entrypoint.s…"   3 weeks ago   Up 3 weeks             0.0.0.0:5763->3000/tcp, [::]:5763->3000/tcp                                                                                       userapp-7
+b51f36b0c374   userapp-6:latest     "docker-entrypoint.s…"   3 weeks ago   Up 3 weeks             0.0.0.0:7676->3000/tcp, [::]:7676->3000/tcp                                                                                       userapp-6
+8bea21d5a868   caddy:2-alpine       "caddy run --config …"   3 weeks ago   Up 4 days              0.0.0.0:80->80/tcp, [::]:80->80/tcp, 0.0.0.0:443->443/tcp, [::]:443->443/tcp, 0.0.0.0:443->443/udp, [::]:443->443/udp, 2019/tcp   platform-caddy-1
+7154f585cd19   20edbde7749f         "docker-entrypoint.s…"   3 weeks ago   Up 3 weeks (healthy)   5432/tcp                                                                                                                          platform-db-1
+root@ubuntu-4gb-hel1-3:~#
