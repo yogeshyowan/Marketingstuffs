@@ -1,0 +1,16 @@
+**/node_modules
+**/dist
+.git
+.cache
+.local
+.agents
+attached_assets
+*.zip
+*.log
+.env
+.env.*
+!.env.example
+README.md
+replit.md
+.replit
+.replitignore
