@@ -23,7 +23,7 @@ COPY lib/integrations-openrouter-ai/package.json     lib/integrations-openrouter
 COPY scripts/package.json                        scripts/package.json
 
 RUN --mount=type=cache,id=pnpm,target=/root/.local/share/pnpm/store \
-    pnpm install --frozen-lockfile=false
+    pnpm install --frozen-lockfile
 
 # ─────────────────────────────────────────────────────────────
 # Stage 2 — build the API server bundle
