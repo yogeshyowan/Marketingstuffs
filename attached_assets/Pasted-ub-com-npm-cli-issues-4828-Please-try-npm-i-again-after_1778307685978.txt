@@ -1,0 +1,40 @@
+ub.com/npm/cli/issues/4828). Please try `npm i` again after removing both package-lock.json and node_modules directory.
+1.841     at requireWithFriendlyError (/repo/node_modules/.pnpm/rollup@4.59.0/node_modules/rollup/dist/native.js:115:9)
+1.841     at Object.<anonymous> (/repo/node_modules/.pnpm/rollup@4.59.0/node_modules/rollup/dist/native.js:124:76)
+1.841     at Module._compile (node:internal/modules/cjs/loader:1830:14)
+1.841     at Object..js (node:internal/modules/cjs/loader:1961:10)
+1.841     at Module.load (node:internal/modules/cjs/loader:1553:32)
+1.841     at Module._load (node:internal/modules/cjs/loader:1355:12)
+1.841     at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+1.841     at loadCJSModuleWithModuleLoad (node:internal/modules/esm/translators:326:3)
+1.841     at ModuleWrap.<anonymous> (node:internal/modules/esm/translators:231:7)
+1.841     at ModuleJob.run (node:internal/modules/esm/module_job:437:25) {
+1.841   [cause]: Error: Cannot find module '@rollup/rollup-linux-x64-musl'
+1.841   Require stack:
+1.841   - /repo/node_modules/.pnpm/rollup@4.59.0/node_modules/rollup/dist/native.js
+1.841       at Module._resolveFilename (node:internal/modules/cjs/loader:1476:15)
+1.841       at wrapResolveFilename (node:internal/modules/cjs/loader:1049:27)
+1.841       at defaultResolveImplForCJSLoading (node:internal/modules/cjs/loader:1073:10)
+1.841       at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1094:12)
+1.841       at Module._load (node:internal/modules/cjs/loader:1262:25)
+1.841       at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+1.841       at Module.require (node:internal/modules/cjs/loader:1576:12)
+1.841       at require (node:internal/modules/helpers:153:16)
+1.841       at requireWithFriendlyError (/repo/node_modules/.pnpm/rollup@4.59.0/node_modules/rollup/dist/native.js:97:10)
+1.841       at Object.<anonymous> (/repo/node_modules/.pnpm/rollup@4.59.0/node_modules/rollup/dist/native.js:124:76) {
+1.841     code: 'MODULE_NOT_FOUND',
+1.841     requireStack: [
+1.841       '/repo/node_modules/.pnpm/rollup@4.59.0/node_modules/rollup/dist/native.js'
+1.841     ]
+1.841   }
+1.841 }
+1.842
+1.842 Node.js v24.15.0
+1.898 /repo/artifacts/gravitywrite-clone:
+1.898  ERR_PNPM_RECURSIVE_RUN_FIRST_FAIL  @workspace/gravitywrite-clone@0.0.0 build: `vite build --config vite.config.ts`
+1.898 Exit status 1
+------
+[+] up 0/2
+ ⠙ Image marketingstuffs-api Building                                                                               4.8s
+ ⠙ Image marketingstuffs-web Building                                                                               4.8s
+target web: failed to solve: process "/bin/sh -c pnpm --filter @workspace/gravitywrite-clone run build" did not complete successfully: exit code: 1

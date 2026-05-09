@@ -3,8 +3,8 @@
 # ─────────────────────────────────────────────────────────────
 # Stage 1 — install all workspace deps (with dev deps)
 # ─────────────────────────────────────────────────────────────
-FROM node:24-alpine AS deps
-RUN apk add --no-cache libc6-compat python3 make g++
+FROM node:24-bookworm-slim AS deps
+RUN apt-get update && apt-get install -y --no-install-recommends python3 make g++ ca-certificates && rm -rf /var/lib/apt/lists/*
 RUN corepack enable && corepack prepare pnpm@10.26.1 --activate
 WORKDIR /repo
 
